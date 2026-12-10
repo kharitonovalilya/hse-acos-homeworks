@@ -1,0 +1,8 @@
+image=gcc:14-bookworm network=private Docker bridge
+server IPv4=172.23.0.2 UDP port=41027
+clients IPv4=172.23.0.3
+server Linux: Linux 7.0.12-linuxkit aarch64
+clients Linux: Linux 7.0.12-linuxkit aarch64
+server network namespace: net:[4026533516]
+clients network namespace: net:[4026533652]
+cc (GCC) 14.3.0

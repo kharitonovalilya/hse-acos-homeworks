@@ -1,0 +1,3 @@
+Сервер слушает 127.0.0.1:41027, поездов: 6
+SUMMARY reason=completed finished=6/6 admitted=6 groups=6 max_wait=25 avg_wait=12.50 warnings=3 time=35
+Завершение диспетчера: reason=completed

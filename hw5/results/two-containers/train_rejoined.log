@@ -1,0 +1,3 @@
+REGISTERED train=001 dir=L-R type=freight arrival=10 state=3
+time=00049 event=REGISTER   train=001 dir=L-R  occupancy=0 | Клиент поезда подключился
+Сервер завершил работу

@@ -1,0 +1,10 @@
+REGISTERED train=003 dir=R-L type=passenger arrival=10 state=0
+time=00050 event=REGISTER   train=003 dir=R-L  occupancy=0 | Клиент поезда подключился
+time=00050 event=ARRIVE     train=003 dir=R-L  occupancy=0 | Пассажирский поезд прибыл на станцию
+time=00050 event=QUEUE      train=003 dir=R-L  occupancy=0 | Поезд ожидает разрешения диспетчера
+time=00075 event=PERMIT     train=003 dir=R-L  occupancy=0 | Диспетчер разрешил въезд
+time=00075 event=ENTER      train=003 dir=R-L  occupancy=1 | Поезд въехал на участок
+time=00075 event=WAIT_ALERT train=003 dir=R-L  occupancy=1 | Поезд достиг порога ожидания
+time=00087 event=PROGRESS   train=003 dir=R-L  occupancy=1 | Поезд проходит однопутный участок
+time=00100 event=EXIT       train=003 dir=R-L  occupancy=0 | Поезд прибыл на другую станцию
+Сервер завершил работу

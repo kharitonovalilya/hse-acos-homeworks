@@ -1,0 +1,31 @@
+SNAPSHOT time=00010 dir=L-R occupancy=1 capacity=2 group=1 finished=0/3
+STATE train=001 dir=L-R type=freight state=ON_TRACK connected=1
+STATE train=002 dir=L-R type=freight state=PLANNED connected=0
+STATE train=003 dir=R-L type=passenger state=PLANNED connected=0
+time=00022 event=PROGRESS   train=001 dir=L-R  occupancy=1 | Поезд проходит однопутный участок
+time=00035 event=EXIT       train=001 dir=L-R  occupancy=0 | Поезд прибыл на другую станцию
+time=00035 event=CLEAR      train=000 dir=L-R  occupancy=0 | Участок освобождён
+time=00049 event=DISCONNECT train=001 dir=L-R  occupancy=0 | Клиент поезда отключился
+time=00049 event=REGISTER   train=001 dir=L-R  occupancy=0 | Клиент поезда подключился
+time=00050 event=REGISTER   train=002 dir=L-R  occupancy=0 | Клиент поезда подключился
+time=00050 event=ARRIVE     train=002 dir=L-R  occupancy=0 | Грузовой поезд прибыл на станцию
+time=00050 event=QUEUE      train=002 dir=L-R  occupancy=0 | Поезд ожидает разрешения диспетчера
+time=00050 event=DIRECTION  train=000 dir=L-R  occupancy=0 | Диспетчер установил направление
+time=00050 event=PERMIT     train=002 dir=L-R  occupancy=0 | Диспетчер разрешил въезд
+time=00050 event=REGISTER   train=003 dir=R-L  occupancy=0 | Клиент поезда подключился
+time=00050 event=ARRIVE     train=003 dir=R-L  occupancy=0 | Пассажирский поезд прибыл на станцию
+time=00050 event=QUEUE      train=003 dir=R-L  occupancy=0 | Поезд ожидает разрешения диспетчера
+time=00050 event=ENTER      train=002 dir=L-R  occupancy=1 | Поезд въехал на участок
+time=00050 event=WAIT_ALERT train=002 dir=L-R  occupancy=1 | Поезд достиг порога ожидания
+time=00062 event=PROGRESS   train=002 dir=L-R  occupancy=1 | Поезд проходит однопутный участок
+time=00075 event=EXIT       train=002 dir=L-R  occupancy=0 | Поезд прибыл на другую станцию
+time=00075 event=CLEAR      train=000 dir=L-R  occupancy=0 | Участок освобождён
+time=00075 event=DIRECTION  train=000 dir=R-L  occupancy=0 | Диспетчер установил направление
+time=00075 event=PERMIT     train=003 dir=R-L  occupancy=0 | Диспетчер разрешил въезд
+time=00075 event=ENTER      train=003 dir=R-L  occupancy=1 | Поезд въехал на участок
+time=00075 event=WAIT_ALERT train=003 dir=R-L  occupancy=1 | Поезд достиг порога ожидания
+time=00087 event=PROGRESS   train=003 dir=R-L  occupancy=1 | Поезд проходит однопутный участок
+time=00100 event=EXIT       train=003 dir=R-L  occupancy=0 | Поезд прибыл на другую станцию
+time=00100 event=CLEAR      train=000 dir=R-L  occupancy=0 | Участок освобождён
+SUMMARY reason=completed finished=3/3 admitted=3 groups=3 max_wait=65 avg_wait=35.00 warnings=2 time=100
+Сервер завершил работу
