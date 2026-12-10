@@ -1,0 +1,3 @@
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Werror -O2  -o railway_server server.c simulation.c config.c net.c
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Werror -O2  -DTRAIN_CLIENT -o railway_train client.c config.c net.c
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Werror -O2  -o railway_observer client.c config.c net.c
